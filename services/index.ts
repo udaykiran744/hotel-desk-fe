@@ -1,0 +1,1 @@
+export { getAvailableHotels } from './hotels'
